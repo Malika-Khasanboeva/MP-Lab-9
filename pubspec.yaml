@@ -1,0 +1,29 @@
+name: lab9_mp
+description: Flutter app demonstrating SharedPreferences, SQLite, and File Storage
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- SharedPreferences for simple key-value storage ---
+  shared_preferences: ^2.3.3
+
+  # --- SQLite database and helper paths ---
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  path_provider: ^2.1.2
+
+  # Optional but recommended for UI
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
